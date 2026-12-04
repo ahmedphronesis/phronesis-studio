@@ -51,7 +51,15 @@ const securityHeaders = [
   { key: "X-DNS-Prefetch-Control", value: "off" },
 ];
 
+// Pin the Turbopack workspace root to this project. Without it, Turbopack
+// walks up and can latch onto an unrelated parent lockfile (e.g. a local
+// sandbox parent), breaking module resolution ("Can't resolve 'bcryptjs'").
+const turbopackRoot = process.cwd();
+
 const nextConfig: NextConfig = {
+  turbopack: {
+    root: turbopackRoot,
+  },
   experimental: {
     optimizePackageImports: ["lucide-react", "framer-motion"],
   },
