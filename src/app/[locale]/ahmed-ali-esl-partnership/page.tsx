@@ -25,13 +25,13 @@ export async function generateMetadata({
       title,
       description,
       type: "website",
-      url: `https://phronesis-studio.com/${locale}/esl-partnership`,
+      url: `https://phronesis-studio.com/${locale}/ahmed-ali-esl-partnership`,
       siteName: "Studio of Phronesis",
       locale: isAR ? "ar_AR" : "en_US",
     },
     alternates: {
-      canonical: `/${locale}/esl-partnership`,
-      languages: { en: "/en/esl-partnership", ar: "/ar/esl-partnership" },
+      canonical: `/${locale}/ahmed-ali-esl-partnership`,
+      languages: { en: "/en/ahmed-ali-esl-partnership", ar: "/ar/ahmed-ali-esl-partnership" },
     },
   };
 }

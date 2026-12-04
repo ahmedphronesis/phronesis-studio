@@ -107,7 +107,7 @@ export function EngagementsPageContent() {
         </div>
 
         {/* NOTE: The ESL Class Partnership is a separate engagement and has
-            its own dedicated page at /esl-partnership. It intentionally does
+            its own dedicated page at /ahmed-ali-esl-partnership. It intentionally does
             NOT appear on this page — this page documents the teacher-training
             program (From Routine to Learning Design) only. */}
 

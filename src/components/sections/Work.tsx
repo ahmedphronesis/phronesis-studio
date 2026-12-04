@@ -81,7 +81,7 @@ export function Work() {
    1. Teacher training program: From Routine to Learning Design
       (full case study lives on /engagements).
    2. ESL Class Partnership at PCLICK, Inc. (its own dedicated
-      page at /esl-partnership, linked separately below). */
+      page at /ahmed-ali-esl-partnership, linked separately below). */
 function EngagementsSection() {
   return (
     <>
@@ -258,7 +258,7 @@ function EslSection() {
         <FadeUp delay={0.25}>
           <div className={`mt-8 flex justify-center ${isAR ? "flex-row-reverse" : ""}`}>
             <a
-              href={isAR ? "/ar/esl-partnership" : "/en/esl-partnership"}
+              href={isAR ? "/ar/ahmed-ali-esl-partnership" : "/en/ahmed-ali-esl-partnership"}
               className={`inline-flex items-center gap-2 px-6 py-3 rounded-full bg-teal hover:bg-teal-bright text-paper text-sm font-medium transition-colors ${isAR ? "flex-row-reverse" : ""}`}
             >
               {isAR ? (

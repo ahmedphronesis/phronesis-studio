@@ -30,7 +30,7 @@ export function Footer() {
     { href: "/publications/depth-of-knowledge", label: "Depth of Knowledge (Book)" },
     { href: "/philosophy", label: "Echoes of Wisdom Podcast" },
     { href: "/engagements", label: "Teacher Training Case Study" },
-    { href: "/esl-partnership", label: "ESL Class Partnership" },
+    { href: "/ahmed-ali-esl-partnership", label: "ESL Class Partnership" },
   ] as const;
 
   // External software systems / live platforms

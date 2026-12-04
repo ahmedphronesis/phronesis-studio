@@ -501,6 +501,9 @@ def generate_default_og(
 
 # ── Page-specific copy (Arabic) ──
 # This must match the website's actual Arabic content from ar.json
+# NOTE: the ESL partnership OG is a bespoke artistic composition generated
+# by scripts/generate_esl_og.py (og-ar/esl.png + og-en/esl-partnership.png).
+# It is intentionally NOT listed here so the generic template never overwrites it.
 PAGES = {
     "home": {
         "kicker": "فيلسوفٌ. مؤلِّفٌ. باني النُّظُم. مربٍّ.",
@@ -587,13 +590,6 @@ PAGES = {
         "badge": "جارٍ الآن",
         "footer": "phronesis-studio.com/ar/engagements",
         "bg": "engagements/clic-module1-group.jpg",
-    },
-    "esl": {
-        "kicker": "شراكة تعليم اللغة الإنجليزية",
-        "title": "شراكة دروس الإنجليزية كلغة ثانية",
-        "subtitle": "تعليمٌ تكميليٌّ للغة الإنجليزية في مقرّ المركز ببانجلاو، بوهول، يؤدي فيه أحمد علي دور الشريك الأكاديمي بوصفه مؤسس نظامٍ أكاديميٍّ متكامل ومؤلفه.",
-        "badge": "تم توقيع الاتفاق",
-        "footer": "phronesis-studio.com/ar/esl-partnership",
     },
 }
 

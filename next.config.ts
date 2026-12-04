@@ -56,6 +56,16 @@ const nextConfig: NextConfig = {
     optimizePackageImports: ["lucide-react", "framer-motion"],
   },
   serverExternalPackages: ["@prisma/client"],
+  async redirects() {
+    return [
+      // The ESL partnership page was renamed from /esl-partnership to a
+      // name-forward slug. Permanent redirects keep every previously shared
+      // or indexed URL resolving (and transfer search signals).
+      { source: "/en/esl-partnership", destination: "/en/ahmed-ali-esl-partnership", permanent: true },
+      { source: "/ar/esl-partnership", destination: "/ar/ahmed-ali-esl-partnership", permanent: true },
+      { source: "/esl-partnership", destination: "/en/ahmed-ali-esl-partnership", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

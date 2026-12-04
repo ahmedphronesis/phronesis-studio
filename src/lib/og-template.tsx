@@ -56,6 +56,25 @@ export async function serveArabicOG(name: string): Promise<Response> {
   });
 }
 
+/**
+ * Serve a pre-generated English OG image (PNG) from /public/og-en/{name}.png.
+ *
+ * Used for pages whose OG is a bespoke artistic composition (e.g. the ESL
+ * partnership "shining steps" artwork) that cannot be reproduced by the
+ * generic Satori template. The PNG is generated offline by
+ * scripts/generate_esl_og.py and served statically here.
+ */
+export async function serveEnglishOG(name: string): Promise<Response> {
+  const pngPath = path.join(ROOT, "og-en", `${name}.png`);
+  const buffer = await fs.readFile(pngPath);
+  return new Response(buffer, {
+    headers: {
+      "Content-Type": "image/png",
+      "Cache-Control": "public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800",
+    },
+  });
+}
+
 export type LoadedAssets = {
   fonts: {
     interRegular: Buffer;
