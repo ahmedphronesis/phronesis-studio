@@ -75,30 +75,28 @@ export function Work() {
   );
 }
 
-/* ==================== ENGAGEMENTS SECTION ==================== */
+/* ==================== ENGAGEMENTS SECTIONS ====================
+   Two independent practices, two separate sections. They are two
+   DIFFERENT engagements and must never be merged into one block:
+   1. Teacher training program: From Routine to Learning Design
+      (full case study lives on /engagements).
+   2. ESL Class Partnership at PCLICK, Inc. (its own dedicated
+      page at /esl-partnership, linked separately below). */
 function EngagementsSection() {
+  return (
+    <>
+      <TrainingSection />
+      <EslSection />
+    </>
+  );
+}
+
+function TrainingSection() {
   const t = useTranslations("work");
   const locale = useLocale();
   const isAR = locale === "ar";
 
-  const modules = [
-    { title: t("engagementsModule1"), desc: t("engagementsModule1Desc"), date: t("engagementsModule1Date"), delivered: true },
-    { title: t("engagementsModule2"), desc: t("engagementsModule2Desc"), date: t("engagementsModule2Date"), delivered: true },
-    { title: t("engagementsModule3"), desc: t("engagementsModule3Desc"), date: t("engagementsModule3Date"), delivered: true },
-    { title: t("engagementsModule4"), desc: t("engagementsModule4Desc"), date: t("engagementsModule4Date"), delivered: true },
-    { title: t("engagementsModule5"), desc: t("engagementsModule5Desc"), date: t("engagementsModule5Date"), delivered: false },
-    { title: t("engagementsModule6"), desc: t("engagementsModule6Desc"), date: t("engagementsModule6Date"), delivered: false },
-    { title: t("engagementsModule7"), desc: t("engagementsModule7Desc"), date: t("engagementsModule7Date"), delivered: false },
-    { title: t("engagementsModule8"), desc: t("engagementsModule8Desc"), date: t("engagementsModule8Date"), delivered: false },
-  ];
-
-  const photos = [
-    { src: "/engagements/clic-module1-group.jpg", caption: t("engagementsPhoto1Caption") },
-    { src: "/engagements/clic-module1-training.jpg", caption: t("engagementsPhoto2Caption") },
-    { src: "/engagements/clic-module1-workshop.jpg", caption: t("engagementsPhoto3Caption") },
-    { src: "/engagements/clic-module2-group.jpg", caption: t("engagementsPhoto4Caption") },
-    { src: "/engagements/clic-module3-group.jpg", caption: t("engagementsPhoto5Caption") },
-  ];
+  const photo = { src: "/engagements/clic-module1-group.jpg", caption: t("engagementsPhoto1Caption") };
 
   return (
     <>
@@ -162,29 +160,16 @@ function EngagementsSection() {
           <FadeUp delay={0.15}>
             <div className="rounded-2xl overflow-hidden border-2 border-gold/30 shadow-[0_20px_60px_-20px_rgba(15,92,94,0.35)]">
               <img
-                src={photos[0].src}
-                alt={photos[0].caption}
+                src={photo.src}
+                alt={photo.caption}
                 className="w-full h-auto object-cover"
               />
               <p className="body-serif text-xs text-ink-dim p-4 bg-paper-warm border-t border-border/40">
-                {photos[0].caption}
+                {photo.caption}
               </p>
             </div>
           </FadeUp>
         </div>
-
-        {/* New partnership banner — signed ESL Class Partnership */}
-        <FadeUp delay={0.2}>
-          <div className={`mt-8 p-6 md:p-8 rounded-2xl bg-gold/5 border border-gold/30 ${isAR ? "text-right" : ""}`} dir={isAR ? "rtl" : "ltr"}>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-gold font-mono">{t("engagementsPartnershipLabel")}</span>
-            <h5 className="display text-ink text-lg md:text-xl mt-2" style={{ fontFamily: isAR ? "var(--font-amiri)" : "var(--font-cormorant)" }}>
-              {t("engagementsPartnershipTitle")}
-            </h5>
-            <p className="inline-block mt-3 px-3 py-1.5 rounded-full border border-teal/20 bg-teal/5 text-[11px] text-teal font-mono">
-              {t("engagementsPartnershipStatus")}
-            </p>
-          </div>
-        </FadeUp>
 
         {/* View full case study — link to dedicated /engagements page */}
         <FadeUp delay={0.25}>
@@ -201,6 +186,89 @@ function EngagementsSection() {
               ) : (
                 <>
                   <span>View full case study, photos, and outcomes</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </>
+              )}
+            </a>
+          </div>
+        </FadeUp>
+      </div>
+    </>
+  );
+}
+
+function EslSection() {
+  const t = useTranslations("work");
+  const locale = useLocale();
+  const isAR = locale === "ar";
+
+  return (
+    <>
+      {/* Divider */}
+      <div className="relative w-full px-6 md:px-12 lg:px-20">
+        <Reveal>
+          <div className="flex items-center gap-6 py-6 md:py-8">
+            <span className="h-px flex-1 bg-border/60" />
+            <span className="text-[10px] uppercase tracking-[0.3em] text-gold font-mono whitespace-nowrap">
+              {t("eslEyebrow")}
+            </span>
+            <span className="h-px flex-1 bg-border/60" />
+          </div>
+        </Reveal>
+      </div>
+
+      {/* Section header */}
+      <div className="relative w-full px-6 md:px-12 lg:px-20 pb-8 md:pb-12">
+        <FadeUp>
+          <h3 className="display text-ink text-3xl md:text-4xl leading-[1.1] mb-4" style={{ fontFamily: isAR ? "var(--font-amiri)" : "var(--font-cormorant)" }}>
+            {t("eslSectionTitle")}
+          </h3>
+        </FadeUp>
+        <FadeUp delay={0.05}>
+          <p className={`body-serif text-sm md:text-base text-ink-soft leading-relaxed max-w-4xl ${isAR ? "text-right" : ""}`} dir={isAR ? "rtl" : "ltr"}>
+            {t("eslSectionIntro")}
+          </p>
+        </FadeUp>
+      </div>
+
+      {/* Partnership details card — gold accents distinguish it from the
+          teal teacher-training card above. No photo: the ESL partnership
+          has its own documentation, separate from the training modules. */}
+      <div className="relative w-full px-6 md:px-12 lg:px-20 pb-12 md:pb-16">
+        <FadeUp delay={0.1}>
+          <div className={`p-6 md:p-8 rounded-2xl bg-gold/5 border border-gold/30 space-y-5 ${isAR ? "text-right" : ""}`} dir={isAR ? "rtl" : "ltr"}>
+            <div>
+              <span className="text-[10px] uppercase tracking-[0.2em] text-gold font-mono">{t("engagementsPartnershipLabel")}</span>
+              <h4 className="display text-ink text-xl md:text-2xl mt-2" style={{ fontFamily: isAR ? "var(--font-amiri)" : "var(--font-cormorant)" }}>
+                {t("engagementsInstitution")}
+              </h4>
+              <p className="body-serif text-sm text-ink-dim mt-1">{t("engagementsLocation")}</p>
+              <p className="body-serif text-sm text-ink-dim">{t("engagementsPrincipal")}</p>
+            </div>
+
+            <div className="space-y-1.5 pt-2 border-t border-gold/20">
+              <p className="body-serif text-sm text-ink-soft">{t("eslRole")}</p>
+              <p className="body-serif text-sm text-ink-soft">{t("eslDelivery")}</p>
+              <p className="body-serif text-sm text-teal font-medium">{t("eslStatusLine")}</p>
+            </div>
+          </div>
+        </FadeUp>
+
+        {/* Own hyperlink — the ESL partnership has its own dedicated page */}
+        <FadeUp delay={0.25}>
+          <div className={`mt-8 flex justify-center ${isAR ? "flex-row-reverse" : ""}`}>
+            <a
+              href={isAR ? "/ar/esl-partnership" : "/en/esl-partnership"}
+              className={`inline-flex items-center gap-2 px-6 py-3 rounded-full bg-teal hover:bg-teal-bright text-paper text-sm font-medium transition-colors ${isAR ? "flex-row-reverse" : ""}`}
+            >
+              {isAR ? (
+                <>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                  <span>{t("eslCta")}</span>
+                </>
+              ) : (
+                <>
+                  <span>{t("eslCta")}</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </>
               )}

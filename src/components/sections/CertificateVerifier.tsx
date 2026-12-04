@@ -43,7 +43,7 @@ const CERTIFICATES: CertRecord[] = [
     id: "SOP-CLIC-2026-001",
     teacherName: "Erlinda Logroño Howell",
     program: "From Routine to Learning Design",
-    institution: "Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK Inc.)",
+    institution: "Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK, Inc.)",
     location: "Kalipayan Road, Danao, Panglao, 6340 Bohol, Philippines",
     duration: "October to December 2026",
     modules: [
@@ -58,7 +58,7 @@ const CERTIFICATES: CertRecord[] = [
     ],
     completionDate: "28 December 2026",
     trainer: "Ahmed Mahmoud Saeed Ahmed Ali",
-    trainerTitle: "Author, Depth of Knowledge (2026) · Founder, Studio of Phronesis · Academic Partner, PCLICK Inc. · Member, British Philosophical Association (BPA)",
+    trainerTitle: "Author, Depth of Knowledge (2026) · Founder, Studio of Phronesis · Academic Partner, PCLICK, Inc. · Member, British Philosophical Association (BPA)",
   },
 ];
 

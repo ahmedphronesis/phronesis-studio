@@ -29,6 +29,8 @@ export function Footer() {
   const ACADEMIC = [
     { href: "/publications/depth-of-knowledge", label: "Depth of Knowledge (Book)" },
     { href: "/philosophy", label: "Echoes of Wisdom Podcast" },
+    { href: "/engagements", label: "Teacher Training Case Study" },
+    { href: "/esl-partnership", label: "ESL Class Partnership" },
   ] as const;
 
   // External software systems / live platforms

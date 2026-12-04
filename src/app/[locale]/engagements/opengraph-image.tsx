@@ -16,7 +16,7 @@ const COPY: Record<"en" | "ar", {
     kicker: "Professional Engagements",
     title: "Professional Development & Teacher Training",
     subtitle:
-      "On-site teacher training at Creative Learning International Center, Panglao, Bohol. An eight-module program grounded in Bloom, Webb DOK, Marzano, and UbD.",
+      "On-site teacher training at PCLICK, Inc., Panglao, Bohol. An eight-module program grounded in Bloom, Webb DOK, Marzano, and UbD.",
     badge: "Live Now",
     footer: "phronesis-studio.com/en/engagements",
   },
@@ -24,7 +24,7 @@ const COPY: Record<"en" | "ar", {
     kicker: "Professional Engagements",
     title: "Professional Development & Teacher Training",
     subtitle:
-      "On-site teacher training at Creative Learning International Center, Panglao, Bohol. An eight-module program grounded in Bloom, Webb DOK, Marzano, and UbD.",
+      "On-site teacher training at PCLICK, Inc., Panglao, Bohol. An eight-module program grounded in Bloom, Webb DOK, Marzano, and UbD.",
     badge: "Live Now",
     footer: "phronesis-studio.com/ar/engagements",
   },

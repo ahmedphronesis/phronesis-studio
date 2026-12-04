@@ -216,7 +216,7 @@ export function ClicPopup() {
             }}
           >
             <span style={{ fontWeight: 600, color: "#0F5C5E" }}>
-              {isAR ? "مركز بانجلاو الإبداعي للتعلم والتفاعل للأطفال (PCLICK Inc.)" : "Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK Inc.)"}
+              {isAR ? "مركز بانجلاو الإبداعي للتعلم والتفاعل للأطفال (PCLICK, Inc.)" : "Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK, Inc.)"}
             </span>
             <br />
             {isAR

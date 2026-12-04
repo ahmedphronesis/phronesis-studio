@@ -106,27 +106,10 @@ export function EngagementsPageContent() {
           </FadeUp>
         </div>
 
-        {/* New partnership — signed ESL Class Partnership */}
-        <FadeUp delay={0.22}>
-          <div className={`mt-8 p-6 md:p-8 rounded-2xl bg-gold/5 border border-gold/30 ${isAR ? "text-right" : ""}`} dir={isAR ? "rtl" : "ltr"}>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-gold font-mono">{t("engagementsPartnershipLabel")}</span>
-            <h4 className="display text-ink text-xl md:text-2xl mt-2" style={{ fontFamily: isAR ? "var(--font-amiri)" : "var(--font-cormorant)" }}>
-              {t("engagementsPartnershipTitle")}
-            </h4>
-            <p className="inline-block mt-3 px-3 py-1.5 rounded-full border border-teal/20 bg-teal/5 text-[11px] text-teal font-mono">
-              {t("engagementsPartnershipStatus")}
-            </p>
-            <div className="mt-4">
-              {t("engagementsPartnershipBody")
-                .split("\n\n")
-                .map((chunk, i) => (
-                  <p key={i} className="body-serif text-sm md:text-base text-ink-soft leading-relaxed mb-3 last:mb-0">
-                    {chunk}
-                  </p>
-                ))}
-            </div>
-          </div>
-        </FadeUp>
+        {/* NOTE: The ESL Class Partnership is a separate engagement and has
+            its own dedicated page at /esl-partnership. It intentionally does
+            NOT appear on this page — this page documents the teacher-training
+            program (From Routine to Learning Design) only. */}
 
         {/* Program modules */}
         <FadeUp delay={0.2}>
