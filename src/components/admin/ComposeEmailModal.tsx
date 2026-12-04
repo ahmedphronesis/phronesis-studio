@@ -212,7 +212,7 @@ export function ComposeEmailModal({
                     type="text"
                     value={attachment}
                     onChange={(e) => setAttachment(e.target.value)}
-                    placeholder="e.g. Training_Proposal_CLIC.pdf (leave empty for no attachment)"
+                    placeholder="e.g. document.pdf (leave empty for no attachment)"
                     className="flex-1 bg-[#F5EFE4]/60 border border-[#E5DDD0] rounded-lg px-4 py-2.5 text-sm text-[#1A1A1A] focus:outline-none focus:border-[#0F5C5E] focus:ring-1 focus:ring-[#0F5C5E]/40 transition-colors"
                   />
                 </div>
