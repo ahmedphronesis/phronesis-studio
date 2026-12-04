@@ -4,7 +4,7 @@ import { db } from "@/lib/db";
 
 const BASE_URL = "https://phronesis-studio.com";
 
-const STATIC_ROUTES = ["", "/about", "/work", "/philosophy", "/publications", "/library", "/method", "/correspondence"];
+const STATIC_ROUTES = ["", "/about", "/work", "/engagements", "/philosophy", "/publications", "/library", "/method", "/correspondence", "/verify"];
 
 // Guide slugs (must match library/[slug]/page.tsx)
 const GUIDE_SLUGS = [
