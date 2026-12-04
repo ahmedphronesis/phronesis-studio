@@ -5,7 +5,7 @@ import { useLocale } from "next-intl";
 import Link from "next/link";
 
 /**
- * Floating "case study cloud" popup showing the current CLIC Panglao
+ * Floating "case study cloud" popup showing the current PCLICK Panglao
  * training engagement. Appears on every page globally.
  *
  * Time-gated: visible from 2026-11-20 00:00 local time through
@@ -51,7 +51,7 @@ export function ClicPopup() {
   return (
     <div
       role="dialog"
-      aria-label="Current engagement: CLIC Panglao teacher training"
+      aria-label="Current engagement: PCLICK Panglao teacher training"
       aria-live="polite"
       dir={rtl ? "rtl" : "ltr"}
       style={{
@@ -97,8 +97,8 @@ export function ClicPopup() {
             src={photo}
             alt={
               isAR
-                ? "صورة جماعية لهيئة التدريس في CLIC Panglao، 30 أكتوبر 2026"
-                : "Faculty group photo, CLIC Panglao, 30 October 2026"
+                ? "صورة جماعية لهيئة التدريس في PCLICK Panglao، 30 أكتوبر 2026"
+                : "Faculty group photo, PCLICK Panglao, 30 October 2026"
             }
             style={{
               width: "100%",
@@ -166,8 +166,8 @@ export function ClicPopup() {
             }}
           >
             {isAR
-              ? "هيئة التدريس في CLIC Panglao، 30 أكتوبر 2026"
-              : "Faculty group photo, CLIC Panglao, 30 October 2026"}
+              ? "هيئة التدريس في PCLICK Panglao، 30 أكتوبر 2026"
+              : "Faculty group photo, PCLICK Panglao, 30 October 2026"}
           </div>
         </div>
 
@@ -216,7 +216,7 @@ export function ClicPopup() {
             }}
           >
             <span style={{ fontWeight: 600, color: "#0F5C5E" }}>
-              {isAR ? "مركز التعلّم الإبداعي الدولي (CLIC)" : "Creative Learning International Center (CLIC)"}
+              {isAR ? "مركز بانجلاو الإبداعي للتعلم والتفاعل للأطفال (PCLICK Inc.)" : "Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK Inc.)"}
             </span>
             <br />
             {isAR

@@ -173,6 +173,19 @@ function EngagementsSection() {
           </FadeUp>
         </div>
 
+        {/* New partnership banner — signed ESL Class Partnership */}
+        <FadeUp delay={0.2}>
+          <div className={`mt-8 p-6 md:p-8 rounded-2xl bg-gold/5 border border-gold/30 ${isAR ? "text-right" : ""}`} dir={isAR ? "rtl" : "ltr"}>
+            <span className="text-[10px] uppercase tracking-[0.2em] text-gold font-mono">{t("engagementsPartnershipLabel")}</span>
+            <h5 className="display text-ink text-lg md:text-xl mt-2" style={{ fontFamily: isAR ? "var(--font-amiri)" : "var(--font-cormorant)" }}>
+              {t("engagementsPartnershipTitle")}
+            </h5>
+            <p className="inline-block mt-3 px-3 py-1.5 rounded-full border border-teal/20 bg-teal/5 text-[11px] text-teal font-mono">
+              {t("engagementsPartnershipStatus")}
+            </p>
+          </div>
+        </FadeUp>
+
         {/* View full case study — link to dedicated /engagements page */}
         <FadeUp delay={0.25}>
           <div className={`mt-8 flex justify-center ${isAR ? "flex-row-reverse" : ""}`}>

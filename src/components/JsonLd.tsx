@@ -34,13 +34,14 @@ export function OrganizationJsonLd() {
     founder: {
       "@type": "Person",
       name: "Ahmed Ali",
+      alternateName: "Ahmed Mahmoud Saeed Ahmed Ali",
       jobTitle: "Philosopher, Author, Educator, Systems Architect, Trainer",
       url: "https://phronesis-studio.com",
     },
     areaServed: "Worldwide",
     knowsLanguage: ["en", "ar"],
     sameAs: [
-      "https://linkedin.com/in/ahmedmahmoudsaeedahmedali",
+      "https://www.linkedin.com/in/ahmedmahmoudsaeedahmedali",
     ],
     contactPoint: {
       "@type": "ContactPoint",
@@ -156,8 +157,11 @@ export function PersonJsonLd() {
     alternateName: "Ahmed Mahmoud Saeed Ahmed Ali",
     jobTitle: "Philosopher, Author, Educator, Systems Architect, Trainer",
     url: "https://phronesis-studio.com",
-    image: "https://phronesis-studio.com/og-image.png",
-    description: "Ahmed Mahmoud Saeed Ahmed Ali is an Egyptian philosopher, author, educator, systems architect, and professional trainer with an international background. Author of 'Depth of Knowledge: A Practical Guide to Designing Rigorous Questions Without AI' (2026, ISBN 979-8-1913137-5-7). Founder of Studio of Phronesis, established in Abu Dhabi, UAE. Member of the British Philosophical Association (BPA). He delivers on-site teacher training and professional development internationally and works across education, scholarship, and software.",
+    image: [
+      "https://phronesis-studio.com/founder-portrait.jpg",
+      "https://phronesis-studio.com/og-image.png",
+    ],
+    description: "Ahmed Mahmoud Saeed Ahmed Ali is an Egyptian philosopher, author, educator, systems architect, and professional trainer with an international background. Author of 'Depth of Knowledge: A Practical Guide to Designing Rigorous Questions Without AI' (2026, ISBN 979-8-1913137-5-7). Founder of Studio of Phronesis, established in Abu Dhabi, UAE. Member of the British Philosophical Association (BPA). He delivers on-site teacher training and professional development internationally and works across education, scholarship, and software. He serves as Academic Partner for the ESL Class Partnership with Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK Inc.) in Panglao, Bohol, Philippines, and is the Founder and Author of the Shining Steps Academic System, an integrated English-language academic system comprising curriculum guides, instructional materials, lesson plans, assessment tools, and a Digital Diagnostic Assessment platform.",
     worksFor: {
       "@id": "https://phronesis-studio.com/#organization",
     },
@@ -177,8 +181,14 @@ export function PersonJsonLd() {
       "Professional Development",
       "Curriculum Design",
       "Educational Consulting",
+      "Shining Steps Academic System",
+      "English as a Second Language",
+      "ESL Curriculum Design",
+      "Digital Diagnostic Assessment",
+      "Differentiated Instruction",
     ],
     occupation: "Author, Educator, and Trainer",
+    knowsLanguage: ["English", "Arabic"],
     authorOf: [
       {
         "@type": "Book",
@@ -191,8 +201,11 @@ export function PersonJsonLd() {
       },
     ],
     sameAs: [
-      "https://linkedin.com/in/ahmedmahmoudsaeedahmedali",
+      "https://www.linkedin.com/in/ahmedmahmoudsaeedahmedali",
       "https://www.amazon.com/author/ahmed-ali",
+      "https://ahmed-ali-academic.vercel.app",
+      "https://ahmed-ali-ops.vercel.app",
+      "https://mr-ahmed-ali.vercel.app",
     ],
   };
 

@@ -59,7 +59,7 @@ export const metadata = {
     },
   },
   description:
-    "Egyptian philosopher, author, and educator with an international background. Founder of Studio of Phronesis (Abu Dhabi, UAE). Author of 'Depth of Knowledge' (2026).",
+    "Egyptian philosopher, author, and educator with an international background. Founder of Studio of Phronesis (Abu Dhabi, UAE). Author of 'Depth of Knowledge' (2026). Academic Partner at PCLICK Inc., Panglao, Bohol, Philippines. Founder of the Shining Steps Academic System.",
   keywords: [
       "Ahmed Ali",
       "Ahmed Mahmoud Saeed Ahmed Ali",
@@ -700,7 +700,25 @@ export const metadata = {
       "history of philosophy podcast",
       "comprehensive philosophy",
       "philosophy without gaps",
-      "bilingual philosophy"
+      "bilingual philosophy",
+      "Ahmed Ali Shining Steps",
+      "Shining Steps Academic System",
+      "Shining Steps English",
+      "Shining Steps books",
+      "Ahmed Ali Academic Partner",
+      "Ahmed Ali PCLICK",
+      "PCLICK Inc Panglao Bohol",
+      "Ahmed Ali ESL",
+      "Ahmed Ali English teacher Philippines",
+      "Ahmed Ali Bohol",
+      "Ahmed Ali Panglao",
+      "Ahmed Ali Philippines",
+      "Ahmed Ali Digital Diagnostic Assessment",
+      "احمد علي معلم انجليزي",
+      "احمد علي الفلبين",
+      "احمد علي بوهول",
+      "احمد علي شريك أكاديمي",
+      "نظام Shining Steps"
   ],
   authors: [{ name: "Ahmed Ali" }],
   creator: "Ahmed Ali",
@@ -722,13 +740,13 @@ export const metadata = {
     siteName: "Studio of Phronesis",
     title: "Ahmed Mahmoud Saeed Ahmed Ali · Studio of Phronesis",
     description:
-      "Egyptian philosopher, author, and educator. Founder of Studio of Phronesis (Abu Dhabi, UAE). Author of 'Depth of Knowledge' (2026).",
+      "Egyptian philosopher, author, and educator. Founder of Studio of Phronesis (Abu Dhabi, UAE). Author of 'Depth of Knowledge' (2026). Academic Partner at PCLICK Inc., Panglao, Bohol, Philippines. Founder of the Shining Steps Academic System.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ahmed Ali · Studio of Phronesis",
     description:
-      "Egyptian philosopher, author, and educator. Founder of Studio of Phronesis (Abu Dhabi, UAE). Author of 'Depth of Knowledge' (2026).",
+      "Egyptian philosopher, author, and educator. Founder of Studio of Phronesis (Abu Dhabi, UAE). Author of 'Depth of Knowledge' (2026). Academic Partner at PCLICK Inc., Panglao, Bohol, Philippines. Founder of the Shining Steps Academic System.",
   },
   robots: {
     index: true,
