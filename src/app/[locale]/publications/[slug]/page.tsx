@@ -27,8 +27,8 @@ export async function generateMetadata({
   const isAR = locale === "ar";
   const t = await getTranslations({ locale, namespace: "publications" });
   const title = isAR
-    ? `${book.titleAr}: ${book.subtitleAr} · Studio of Phronesis`
-    : `${book.title}: ${book.subtitle} · Studio of Phronesis`;
+    ? `${book.titleAr}: ${book.subtitleAr}`
+    : `${book.title}: ${book.subtitle}`;
   const baseDesc = isAR ? book.descriptionAr[0] : book.description[0];
   const endorsementClause = isAR
     ? " حظي الكتابُ بتزكيةٍ علميةٍ من د. فرانك هوزلبارث."

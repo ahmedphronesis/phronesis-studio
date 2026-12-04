@@ -18,7 +18,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const tEchoes = await getTranslations({ locale, namespace: "echoes" });
-  const title = `${tEchoes("forthcomingTitle")} · Studio of Phronesis`;
+  const title = `${tEchoes("forthcomingTitle")}`;
   const description = tEchoes("forthcomingBody");
   const ogImage = "/school-of-athens-faded.jpg";
   const canonical = `/${locale}/philosophy/history-of-philosophy`;

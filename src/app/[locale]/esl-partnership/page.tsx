@@ -15,7 +15,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const isAR = locale === "ar";
   const t = await getTranslations({ locale, namespace: "esl" });
-  const title = `${t("title")} · Studio of Phronesis`;
+  const title = `${t("title")}`;
   const description = t("intro");
 
   return {

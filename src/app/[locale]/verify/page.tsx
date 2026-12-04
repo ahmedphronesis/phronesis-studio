@@ -13,7 +13,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const title = "Certificate Verification · Studio of Phronesis";
+  const title = "Certificate Verification";
   const description = "Verify the authenticity of a certificate issued by Ahmed Ali through Studio of Phronesis. Enter the certificate ID or scan the QR code to confirm the recipient's name and the modules completed under his training.";
 
   return {

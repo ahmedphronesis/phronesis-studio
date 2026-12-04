@@ -79,7 +79,7 @@ export async function generateMetadata({
   const ogImage = "/og-image.png";
 
   const t = await getTranslations({ locale, namespace: "workContent" });
-  const title = `${t(project.nameKey)} · Studio of Phronesis`;
+  const title = `${t(project.nameKey)}`;
   const description = t(project.descKey);
   return {
     title,
