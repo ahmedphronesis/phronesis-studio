@@ -60,6 +60,10 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: turbopackRoot,
   },
+  // Pin output file tracing to this project as well: during `next build`,
+  // Next.js walks up from the lockfile the same way Turbopack does and can
+  // infer the sandbox parent as workspace root, failing the build.
+  outputFileTracingRoot: turbopackRoot,
   experimental: {
     optimizePackageImports: ["lucide-react", "framer-motion"],
   },
