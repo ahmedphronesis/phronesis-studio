@@ -304,6 +304,7 @@ function ProfileTab() {
 function ExperienceTab() {
   const t = useTranslations("about");
   const roles = [
+    { role: t("exp0Role"), org: t("exp0Org"), date: t("exp0Date"), body: t("exp0Body"), bullets: t.raw("exp0Bullets") as string[] },
     { role: t("exp1Role"), org: t("exp1Org"), date: t("exp1Date"), body: t("exp1Body"), bullets: t.raw("exp1Bullets") as string[] },
     { role: t("exp2Role"), org: t("exp2Org"), date: t("exp2Date"), body: t("exp2Body"), bullets: t.raw("exp2Bullets") as string[] },
     { role: t("exp3Role"), org: t("exp3Org"), date: t("exp3Date"), body: t("exp3Body"), bullets: t.raw("exp3Bullets") as string[] },
@@ -330,7 +331,9 @@ function ExperienceTab() {
                 <p className="body-serif text-sm text-ink-dim">{r.org}</p>
               </div>
               <div className="lg:col-span-4">
-                <p className="body-serif text-sm text-ink-soft leading-relaxed mb-4">{r.body}</p>
+                {r.body && (
+                  <p className="body-serif text-sm text-ink-soft leading-relaxed mb-4">{r.body}</p>
+                )}
                 <ul className="space-y-1.5">
                   {r.bullets.map((b, j) => (
                     <li key={j} className="flex items-start gap-2 text-xs text-ink-dim leading-relaxed body-serif">

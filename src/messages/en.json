@@ -930,13 +930,22 @@
     "profileSummary": "High-impact operations leader and educator with 8+ years of progressive experience across academia, retail, telecommunications, and family entertainment: on the ground in the UAE, Egypt, Oman, Saudi Arabia, and the Philippines, and remotely for clients in the UK for over three years and the USA for over one. ISO 9001 and 45001 Internal Auditor. 21% year-one revenue growth. Faculty Head for Model United Nations, coached students to Best School at MANORMUN V 2026.\n\nLINK:ahmed-ali-ops.vercel.app|View Full Professional & Operations Portfolio",
     "profileTeachingExpertise": "Philosopher-educator licensed by ADEK in MSC and Islamic Education, teaching Grades 1 to 12 in the American Curriculum with subject mapping to IB MYP, Cambridge Global Perspectives, IB TOK, and A-Level Philosophy. BA in Philosophy (Alexandria University), PGDE (Al-Azhar University). Faculty Head for Model United Nations.\n\nLINK:mr-ahmed-ali.vercel.app|View Full K-12 Teaching Portfolio",
     "experienceLabel": "Work Experience",
+    "exp0Role": "Academic Partner and Curriculum Designer",
+    "exp0Org": "Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK, Inc.)",
+    "exp0Date": "Oct 2026 to Present",
+    "exp0Body": "",
+    "exp0Bullets": [
+      "Conceived and sole-authored Shining Steps, an eleven-level (L0–L10) ESL fluency ladder curriculum for young learners, integrating graded lesson books, visual story assets, gamified progression and a six-criterion speaking rubric; partnership formalized through a signed Memorandum of Agreement.",
+      "Designed and shipped the curriculum's companion digital assessment platform as a solo full-stack build (Next.js, TypeScript, Prisma, PostgreSQL, Vercel), featuring a server-side adaptive placement engine, automated writing scores with teacher review queues, one-on-one speaking assessment kits, class roster management and gamified learner dashboards; verified by 62/62 passing automated end-to-end tests.",
+      "Authored the complete teacher enablement suite: a teacher training booklet, screenshot-based platform guides for teachers, students and parents, and credential and class-code onboarding for teaching staff.",
+      "Conceived and designed the complete curriculum of From Routine to Learning Design, an eight-module teacher training programme for Kindergarten to Grade 3 educators, grounded in Bloom's Taxonomy, Webb's Depth of Knowledge, Marzano's New Taxonomy and Understanding by Design, and aligned to DepEd standards.",
+      "Guide each participating teacher to produce a 16-point lesson plan, a cognitive depth audit and a five-question formative assessment using Plickers, rubric-evaluated and closed with a peer-reviewed final lesson plan."
+    ],
     "exp1Role": "Founder & Education Consultant",
     "exp1Org": "Studio of Phronesis",
     "exp1Date": "Aug 2026 to Present",
     "exp1Body": "Founded Studio of Phronesis as a practice grounded in philosophy, practical wisdom (phronesis), and the discipline of closing the gap between what is and what should be. The studio operates across three dimensions: educational consultation and on-site teacher training for institutions internationally, with programs custom-designed to each institution's curriculum standards and grounded in established research (Bloom, Webb, Marzano, UbD, P21); philosophical scholarship and public philosophy, including authorship of Depth of Knowledge (2026), membership in the British Philosophical Association, and production of the bilingual Echoes of Wisdom philosophy podcast; and systems architecture, building production-grade software platforms for education, including MSCS Academy and DiplomatiQ.",
     "exp1Bullets": [
-      "Delivered an 8-module teacher training program at PCLICK, Inc., Panglao, Philippines (Oct-Dec 2026), grounded in Bloom, Webb DOK, Marzano, UbD, and Depth of Knowledge (2026), aligned to DepEd K to 3 standards",
-      "Serve as Academic Partner for the ESL Class Partnership at PCLICK, Inc. (Panglao, Bohol, Philippines), delivering the Shining Steps Academic System: curriculum guides for each proficiency level, instructional materials, lesson plans, assessment tools, and a Digital Diagnostic Assessment platform",
       "Authored Depth of Knowledge (2026, ISBN 979-8-1913137-5-7, 149 pages), available on Amazon; member of the British Philosophical Association (BPA)",
       "Produced Echoes of Wisdom, a bilingual philosophy podcast (16 episodes, 2 seasons); built MSCS Academy and DiplomatiQ educational software platforms"
     ],
