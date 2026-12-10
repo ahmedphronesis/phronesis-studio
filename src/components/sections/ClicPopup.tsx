@@ -9,7 +9,7 @@ import Link from "next/link";
  * training engagement. Appears on every page globally.
  *
  * Time-gated: visible from 2026-11-20 00:00 local time through
- * 2026-12-31 23:59 local time. Outside this window, renders nothing.
+ * 2027-01-18 23:59 local time. Outside this window, renders nothing.
  *
  * Display logic: the popup appears on every page load (after a soft
  * 1.4s delay so it doesn't fight the hero). If the visitor closes it,
@@ -20,7 +20,7 @@ import Link from "next/link";
  */
 
 const CAMPAIGN_START = new Date(2026, 10, 20, 0, 0, 0); // Nov 20, 2026 local
-const CAMPAIGN_END = new Date(2026, 11, 31, 23, 59, 59); // Dec 31, 2026 23:59 local
+const CAMPAIGN_END = new Date(2027, 0, 18, 23, 59, 59); // Jan 18, 2027 23:59 local
 
 export function ClicPopup() {
   const locale = useLocale() as "en" | "ar";
@@ -240,8 +240,8 @@ export function ClicPopup() {
             }}
           >
             {isAR
-              ? "الوحدات ١–٤ مكتملة · الوحدات ٥–٨ جارية أسبوعياً حتى ديسمبر ٢٠٢٦"
-              : "Modules 1–4 delivered · Modules 5–8 ongoing weekly through Dec 2026"}
+              ? "الوحدات ١–٥ مكتملة · الوحدات ٦–٨ مُجدوَلة أسبوعياً بدءاً من يناير ٢٠٢٧"
+              : "Modules 1–5 delivered · Modules 6–8 scheduled weekly from Jan 2027"}
           </div>
 
           {/* CTA */}
@@ -286,7 +286,7 @@ export function ClicPopup() {
                 color: "#777",
               }}
             >
-              {isAR ? "من خلال ستوديو فرونسيس" : "Through 31 Dec 2026"}
+              {isAR ? "حتى ١٨ يناير ٢٠٢٧" : "Through 18 Jan 2027"}
             </div>
           </div>
         </div>
